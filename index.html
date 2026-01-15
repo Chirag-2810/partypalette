@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bliss - Massage Parlor & Party Entertainment</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fffaf8;
+      --accent:#d7a9a7;
+      --muted:#f3eaea;
+      --dark:#222;
+      --purple:#6b4bb6;
+    }
+    *{box-sizing:border-box}
+    body{font-family: 'Montserrat', system-ui, Arial; margin:0;background:var(--bg); color:var(--dark);}
+    .container{max-width:1100px;margin:24px auto;padding:28px;display:grid;grid-template-columns:1fr 360px;gap:24px}
+
+    /* Left column (flyer info) */
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.95), rgba(255,255,255,0.9));padding:28px;border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,0.08);border:1px solid rgba(0,0,0,0.03)}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{width:56px;height:56px}
+    h1{font-family:'Playfair Display',serif;margin:12px 0 18px;font-size:34px}
+
+    .section-title{display:inline-block;background:var(--accent);color:#fff;padding:10px 14px;border-radius:8px;font-weight:600;margin-bottom:12px}
+    .services{background:var(--muted);padding:8px;border-radius:8px}
+    .row{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid rgba(0,0,0,0.04)}
+    .row:last-child{border-bottom:none}
+    .small{font-size:14px;color:#444}
+    .price{font-weight:700}
+    .price .extra{display:block;color:var(--purple);font-weight:700;font-size:15px}
+
+    .party-list{margin-top:18px}
+    .note{font-size:13px;color:#6b6b6b;margin-top:16px}
+
+    /* Contact & QR */
+    .bottom{display:flex;align-items:flex-start;gap:18px;margin-top:18px}
+    .contact{font-weight:600}
+    .qr{width:180px;height:180px;border-radius:6px;background:#fff;display:flex;align-items:center;justify-content:center;padding:10px;border:6px solid #f7f7f7}
+    .ig{margin-top:8px;font-weight:700;color:var(--purple);letter-spacing:1px}
+
+    /* Right column (images column) */
+    .aside{display:flex;flex-direction:column;gap:14px;align-items:center}
+    .polaroid{width:100%;background:#fff;padding:8px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.08);text-align:center}
+    .polaroid img{width:202px;height:202px;border-radius:6px}
+    .label{font-family:'Playfair Display';font-weight:700;margin-top:8px}
+
+    /* decorations below */
+    .decors{display:flex;gap:10px;align-items:center}
+    .decors img{width:200px;height:200px;object-fit:cover;border-radius:8px}
+
+    /* Responsive */
+    @media (max-width:980px){.container{grid-template-columns:1fr;max-width:720px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <main class="card">
+      <div class="brand">
+        <img src="C:\Users\chira\OneDrive\Desktop\Websites\Ani Di Website\PartyPalette.jpeg" alt="Bliss logo">
+        <div>
+          <div style="font-size:12px;color:#777">Bliss</div>
+          <div style="font-size:11px;color:#aaa">Under the Stars...</div>
+        </div>
+      </div>
+
+      <h1>Party Entertainment &amp; Beauty Consultant</h1>
+
+      <div class="party-list">
+        <div class="section-title">PARTY ENTERTAINMENT</div>
+        <div class="services">
+          <div class="row"><div class="small">Balloon Twisting</div><div class="price">$85/hour</div></div>
+          <div class="row"><div class="small">Face Painting</div><div class="price">$85/hour</div></div>
+          <div class="row"><div class="small">Fairy/Tinsel hairs</div><div class="price">$100/hour</div></div>
+          <div class="row"><div class="small">Spa Parties</div><div class="price">$100/hour</div></div>
+          <div class="row"><div class="small">Character Appearance</div><div class="price">$65/30min</div></div>
+          <div class="row"><div class="small">Candle decor</div><div class="price">$100/hour</div></div>
+          <div class="row"><div class="small">Decoupage Pots/ painting</div><div class="price">$100/hour</div></div>
+		  <div class="row"><div class="small">Slumber Party - 4 Tent Set Up<br>(Introductory Offer)</div><div class="price">$200</div></div>
+        </div>
+      </div>
+
+      <p class="note">Note :<br>• 2 hours Minimum Required for Party Booking.<br>• Commute Charges according to Distance.</p>
+
+      <div class="bottom">
+        <div>
+          <div style="font-size:13px;color:#777">Decors</div>
+          <div class="decors" style="margin-top:8px">
+            <img src="Decor.jpeg" alt="dec1">
+          </div>
+
+          <p style="margin-top:12px;font-size:14px;color:#234"><span class="contact">Contact -<br>Raunaq Gupta<br>5512262604</span></p>
+        </div>
+
+        <div style="margin-left:auto;text-align:center">
+          <div class="qr">
+            <!-- Replace src below with actual QR image if available -->
+            <img src="Instagram.png" alt="qr" style="width:100%;height:100%;object-fit:contain">
+          </div>
+          <div class="ig">@BLISSATPARTYPALETTE</div>
+        </div>
+      </div>
+
+    </main>
+
+    <aside class="aside">
+      <div class="polaroid">
+        <img src="SlumberParty.jpeg" alt="slumber party">
+        <div class="label">Slumber Parties</div>
+      </div>
+
+      <div class="polaroid">
+        <img src="BalloonTwisting.jpeg" alt="balloon twisting">
+        <div class="label">Balloon Twisting</div>
+      </div>
+
+      <div class="polaroid">
+        <img src="FacePainting.jpeg" alt="face painting">
+        <div class="label">Face Painting</div>
+      </div>
+
+      <div class="polaroid">
+        <img src="HairTinsel.jpeg" alt="fairy hairs">
+        <div class="label">Fairy/Tinsel Hairs</div>
+      </div>
+
+    </aside>
+  </div>
+</body>
+</html>

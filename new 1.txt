@@ -1,0 +1,7 @@
+      <div style="margin-top:8px">
+        <div class="section-title">MASSAGE SERVICES</div>
+        <div class="services">
+          <div class="row"><div class="small">Adult Head Massage</div><div class="price">$35/30 min<span class="extra">$50/45 min</span></div></div>
+          <div class="row"><div class="small">Kids Head Massage</div><div class="price">$20/15 min</div></div>
+        </div>
+      </div>
